@@ -2368,6 +2368,12 @@ void renderUI()
             {
                 region_t region;
                 region.name = region_name;
+                if (strcmp(region_name, "blue") == 0 || strcmp(region_name, "Blue") == 0)
+                    region.tint = Color(0.0f, 0.0f, 1.0f);
+                if (strcmp(region_name, "red") == 0 || strcmp(region_name, "Red") == 0)
+                    region.tint = Color(1.0f, 0.0f, 0.0f);
+                if (strcmp(region_name, "yellow") == 0 || strcmp(region_name, "Yellow") == 0)
+                    region.tint = Color(1.0f, 1.0f, 0.0f);
                 map_state->regions.push_back(region);
                 region_name[0] = '\0';
                 map_state->selected_region = (int)map_state->regions.size() - 1;

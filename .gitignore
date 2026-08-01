@@ -5,5 +5,21 @@ build/
 wads/
 
 *.WAD
+*.wad
 *.dll
 *.so
+
+# Cmake artifacts
+CMakeCache.txt
+CMakeFiles/*
+Makefile
+cmake_install.cmake
+src/CMakeCache.txt
+src/CMakeFiles/*
+src/Makefile
+src/cmake_install.cmake
+
+# Build artifacts
+bin/*
+lib/*
+
